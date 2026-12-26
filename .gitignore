@@ -1,0 +1,30 @@
+# 1. Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 2. Next.js build output
+.next/
+out/
+build/
+
+# 3. Environment variables (Next.js hỗ trợ nhiều loại file env)
+.env
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 4. Database (CỰC KỲ QUAN TRỌNG - Bỏ qua file SQLite để không bị lộ/ghi đè dữ liệu nhận diện)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# 5. IDE và OS files (Rất cần thiết vì bạn đang dùng công cụ của JetBrains/WebStorm)
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
